@@ -312,7 +312,7 @@ public class Main {
                 readInt("Enter student ID: ");
 
         int courseId =
-                readInt("Enter course ID: ");
+                readInt("Enter course ID : ");
 
         int enrollmentId =
                 IdGenerator.generateEnrollmentId();
